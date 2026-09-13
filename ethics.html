@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        出版伦理声明 | 泰中学刊 | Journal of Thai Chinese Studies
+    </title>
+
+    <meta
+        name="description"
+        content="《泰中学刊》出版伦理声明，规定作者、审稿人、编辑的伦理责任，以及学术不端处理、版权与开放获取、投诉与申诉等事项。"
+    >
+
+    <style>
+
+        :root {
+            --paper: #F5EFE3;
+            --paper-light: #FBF7EF;
+            --red: #7A1F1F;
+            --red-light: #8B2E2E;
+            --deep-red: #4E1717;
+            --gold: #A67C32;
+            --bronze: #8C6A2F;
+            --text: #2F2925;
+            --muted: #75675C;
+            --border: #D8C6A4;
+            --white: #FFFFFF;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--paper);
+            color: var(--text);
+            font-family:
+                "Noto Serif SC",
+                "Source Han Serif SC",
+                "Songti SC",
+                "STSong",
+                "SimSun",
+                serif;
+            line-height: 1.9;
+        }
+
+
+        /* =====================================
+           顶部 Logo
+        ===================================== */
+
+        .journal-header {
+            background: var(--paper-light);
+            text-align: center;
+            padding: 28px 20px 20px;
+        }
+
+        .journal-logo {
+            width: 520px;
+            max-width: 92%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+
+        /* =====================================
+           导航栏
+        ===================================== */
+
+        .main-nav {
+            background: var(--red);
+            border-top: 3px solid var(--gold);
+            border-bottom: 3px solid var(--gold);
+        }
+
+        .main-nav ul {
+            max-width: 1250px;
+            margin: 0 auto;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+        }
+
+        .main-nav li {
+            flex: 1;
+            text-align: center;
+        }
+
+        .main-nav a {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 72px;
+            padding: 10px 5px;
+            color: var(--white);
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .main-nav a:hover {
+            background: var(--red-light);
+        }
+
+        .main-nav .en {
+            display: block;
+            margin-top: 2px;
+            font-family:
+                Georgia,
+                "Times New Roman",
+                serif;
+            font-size: 9px;
+            opacity: 0.82;
+        }
+
+
+        /* =====================================
+           页面标题区
+        ===================================== */
+
+        .title-section {
+            background: var(--paper-light);
+            padding: 60px 30px 45px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .title-inner {
+            max-width: 960px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .title-section h1 {
+            color: var(--red);
+            font-size: 36px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            margin-bottom: 8px;
+        }
+
+        .title-en {
+            color: var(--bronze);
+            font-family:
+                Georgia,
+                "Times New Roman",
+                serif;
+            font-size: 18px;
+            margin-bottom: 22px;
+        }
+
+        .title-divider {
+            width: 80px;
+            height: 3px;
+            background: var(--gold);
+            margin: 0 auto 28px;
+        }
+
+        .intro {
+            text-align: justify;
+            text-indent: 2em;
+            font-size: 16px;
+            line-height: 2;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+
+        /* =====================================
+           正文区域
+        ===================================== */
+
+        .document-section {
+            padding: 55px 30px 75px;
+        }
+
+        .document {
+            max-width: 960px;
+            margin: 0 auto;
+            background: var(--paper-light);
+            border: 1px solid var(--border);
+            border-top: 5px solid var(--red);
+            padding: 48px 58px 52px;
+            box-shadow:
+                0 6px 18px
+                rgba(70, 40, 20, 0.05);
+        }
+
+
+        /* =====================================
+           一级标题
+        ===================================== */
+
+        .chapter {
+            margin-bottom: 34px;
+        }
+
+        .chapter:last-of-type {
+            margin-bottom: 20px;
+        }
+
+        .chapter-title {
+            color: var(--red);
+            font-size: 21px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            line-height: 1.8;
+        }
+
+
+        /* =====================================
+           二级条款
+        ===================================== */
+
+        .article {
+            margin-bottom: 11px;
+            font-size: 16px;
+            line-height: 2;
+            text-align: justify;
+        }
+
+        .article:last-child {
+            margin-bottom: 0;
+        }
+
+        .article-title {
+            font-weight: 700;
+            color: var(--text);
+        }
+
+
+        /* =====================================
+           三级列项
+        ===================================== */
+
+        .sub-items {
+            margin:
+                8px
+                0
+                10px
+                2em;
+        }
+
+        .sub-item {
+            font-size: 16px;
+            line-height: 1.95;
+            text-align: justify;
+            margin-bottom: 4px;
+        }
+
+
+        /* =====================================
+           特别条款
+        ===================================== */
+
+        .final-clause {
+            border-top: 1px solid var(--border);
+            margin-top: 36px;
+            padding-top: 28px;
+        }
+
+
+        /* =====================================
+           法人信息
+        ===================================== */
+
+        .publisher-note {
+            margin-top: 24px;
+            padding: 20px 22px;
+            background: var(--paper);
+            border-left: 4px solid var(--gold);
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .publisher-note strong {
+            color: var(--red);
+        }
+
+        .publisher-en {
+            display: block;
+            margin-top: 4px;
+            font-family:
+                Georgia,
+                "Times New Roman",
+                serif;
+            font-size: 12px;
+        }
+
+
+        /* =====================================
+           落款
+        ===================================== */
+
+        .signature {
+            margin-top: 45px;
+            text-align: right;
+            font-size: 16px;
+            line-height: 2;
+        }
+
+        .signature .office {
+            font-weight: 600;
+        }
+
+
+        /* =====================================
+           页脚
+        ===================================== */
+
+        footer {
+            background: var(--deep-red);
+            color: #D9C59A;
+            text-align: center;
+            padding: 24px 15px;
+            border-top: 3px solid var(--gold);
+            font-family:
+                Georgia,
+                "Times New Roman",
+                serif;
+            font-size: 12px;
+        }
+
+
+        /* =====================================
+           平板
+        ===================================== */
+
+        @media (max-width: 900px) {
+
+            .main-nav ul {
+                flex-wrap: wrap;
+            }
+
+            .main-nav li {
+                flex: 0 0 25%;
+            }
+
+            .document {
+                padding:
+                    40px
+                    38px;
+            }
+        }
+
+
+        /* =====================================
+           手机
+        ===================================== */
+
+        @media (max-width: 650px) {
+
+            .journal-logo {
+                width: 95%;
+            }
+
+            .main-nav li {
+                flex: 0 0 50%;
+            }
+
+            .main-nav a {
+                min-height: 64px;
+                font-size: 14px;
+            }
+
+            .title-section {
+                padding:
+                    45px
+                    22px
+                    38px;
+            }
+
+            .title-section h1 {
+                font-size: 28px;
+                letter-spacing: 0.03em;
+            }
+
+            .title-en {
+                font-size: 15px;
+            }
+
+            .document-section {
+                padding:
+                    35px
+                    16px
+                    55px;
+            }
+
+            .document {
+                padding:
+                    32px
+                    22px
+                    38px;
+            }
+
+            .chapter-title {
+                font-size: 19px;
+            }
+
+            .article,
+            .sub-item {
+                font-size: 15px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================
+     Logo
+===================================== -->
+
+<header class="journal-header">
+
+    <img
+        src="logo.png"
+        alt="泰中学刊 Journal of Thai Chinese Studies"
+        class="journal-logo"
+    >
+
+</header>
+
+
+<!-- =====================================
+     导航栏
+===================================== -->
+
+<nav class="main-nav">
+
+    <ul>
+
+        <li>
+            <a href="index.html">
+                首页
+                <span class="en">Home</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="history.html">
+                过往历史
+                <span class="en">History</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="society.html">
+                泰中学会
+                <span class="en">Thai-Chinese Society</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="editorial-board.html">
+                学刊编委
+                <span class="en">Editorial Board</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="submission.html">
+                投稿指南
+                <span class="en">Submission Guidelines</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="ethics.html">
+                出版伦理
+                <span class="en">Publication Ethics</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="contact.html">
+                联系我们
+                <span class="en">Contact</span>
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+<main>
+
+
+<!-- =====================================
+     标题
+===================================== -->
+
+<section class="title-section">
+
+    <div class="title-inner">
+
+        <h1>
+            《泰中学刊》出版伦理声明
+        </h1>
+
+        <div class="title-en">
+            Publication Ethics Statement
+        </div>
+
+        <div class="title-divider"></div>
+
+        <p class="intro">
+            《泰中学刊》严格遵守国际学术出版伦理规范，参照国际出版伦理委员会相关准则，结合本刊学术出版实际，制定本出版伦理声明。本刊编辑、编委、审稿人及作者均应遵守本声明所列各项规定，共同维护学术诚信和出版秩序。
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     正文
+===================================== -->
+
+<section class="document-section">
+
+    <article class="document">
+
+
+        <!-- 一、作者伦理责任 -->
+
+        <section class="chapter">
+
+            <h2 class="chapter-title">
+                一、作者伦理责任
+            </h2>
+
+            <p class="article">
+                <span class="article-title">
+                    （一）原创性声明。
+                </span>
+                作者须保证所投稿件为本人原创研究成果，不存在抄袭、剽窃、伪造数据等学术不端行为。引用他人研究成果时，须以规范的注释或参考文献形式明确标注出处。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （二）一稿一投。
+                </span>
+                投稿稿件不得同时投递其他期刊或出版物。稿件在《泰中学刊》审稿期间，未经编辑部书面同意，不得撤回后另投其他刊物。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （三）利益冲突声明。
+                </span>
+                作者须在投稿时如实披露可能影响研究客观性的利益关系，包括但不限于经济利益、学术竞争关系、机构资助关系等。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （四）署名规范。
+                </span>
+                所有署名作者须对论文内容有实质性贡献，并同意最终版本的发表。不得将未参与研究的人员列为作者，也不得遗漏对研究有实质性贡献的研究者。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （五）数据真实性。
+                </span>
+                作者须保证论文中使用的数据、图表、案例及其他资料真实、准确、可靠，不得篡改、捏造或者选择性使用研究数据。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （六）重复发表。
+                </span>
+                已公开发表的成果不得再次投稿。如确需基于已发表成果开展延伸研究，作者须在投稿时予以说明，并与前期成果作出明确区分。
+            </p>
+
+        </section>
+
+
+        <!-- 二、审稿人伦理责任 -->
+
+        <section class="chapter">
+
+            <h2 class="chapter-title">
+                二、审稿人伦理责任
+            </h2>
+
+            <p class="article">
+                <span class="article-title">
+                    （一）客观公正。
+                </span>
+                审稿人须以稿件的学术质量为主要评判依据，对稿件作出客观、公正、专业和具有建设性的评价，不得因作者的国籍、性别、所属机构或者学术立场等因素产生偏见。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （二）保密义务。
+                </span>
+                审稿人须对审稿过程中接触到的稿件内容严格保密，不得向无关第三方透露稿件内容，也不得利用审稿过程中获得的信息谋取个人利益。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （三）利益回避。
+                </span>
+                审稿人与作者存在可能影响公正评议的利益冲突，包括合作关系、师生关系、竞争关系等情形时，应主动向编辑部声明并申请回避。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （四）及时审稿。
+                </span>
+                审稿人应在约定时间内完成审稿工作。如因特殊原因不能按期完成，应及时通知编辑部，由编辑部另行安排。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （五）尊重知识产权。
+                </span>
+                审稿人不得将未发表稿件中的学术观点、研究方法、研究数据或者其他成果据为己有，也不得未经许可用于本人研究。
+            </p>
+
+        </section>
+
+
+        <!-- 三、编辑伦理责任 -->
+
+        <section class="chapter">
+
+            <h2 class="chapter-title">
+                三、编辑伦理责任
+            </h2>
+
+            <p class="article">
+                <span class="article-title">
+                    （一）公正决策。
+                </span>
+                编辑应以稿件学术质量、学术规范及是否符合本刊办刊范围作为主要依据作出处理决定，不得因作者的身份、机构、国籍、种族、性别或者宗教信仰等因素作出不公正判断。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （二）保密义务。
+                </span>
+                编辑须对稿件内容、审稿人身份及审稿意见等审稿信息承担保密义务。未经有关方面同意，不得向无关第三方披露。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （三）利益回避。
+                </span>
+                编辑与投稿作者存在可能影响公正处理的利益冲突时，应主动回避，并将该稿件交由其他编辑负责处理。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （四）尊重审稿意见。
+                </span>
+                编辑应充分尊重审稿人的专业意见，并结合稿件质量及本刊出版要求综合作出处理决定。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （五）及时处理。
+                </span>
+                编辑应在合理期限内完成稿件初审、送审、意见反馈及后续处理工作，不得无故延误审稿和出版进程。
+            </p>
+
+        </section>
+
+
+        <!-- 四、学术不端处理 -->
+
+        <section class="chapter">
+
+            <h2 class="chapter-title">
+                四、学术不端处理
+            </h2>
+
+            <p class="article">
+                <span class="article-title">
+                    （一）检测机制。
+                </span>
+                本刊将采用学术不端检测系统对投稿稿件进行查重检测，并对疑似存在学术不端行为的稿件进行进一步核查。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （二）处理程序。
+                </span>
+                一旦发现或者收到有关学术不端行为的举报，编辑部将依照必要程序开展调查，听取相关作者说明或者申辩，并根据调查结果作出处理。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （三）处理措施。
+                </span>
+                根据学术不端行为的性质和严重程度，本刊可采取以下一种或者多种处理措施：
+            </p>
+
+            <div class="sub-items">
+
+                <div class="sub-item">
+                    1. 对尚未录用或者尚未发表的稿件作退稿处理；
+                </div>
+
+                <div class="sub-item">
+                    2. 对已经发表的论文发布更正声明或者撤稿声明；
+                </div>
+
+                <div class="sub-item">
+                    3. 必要时通知作者所在单位或者有关资助机构；
+                </div>
+
+                <div class="sub-item">
+                    4. 视情形在一定期限内不再接受有关作者投稿。
+                </div>
+
+            </div>
+
+            <p class="article">
+                <span class="article-title">
+                    （四）更正与撤稿。
+                </span>
+                已发表论文如被发现存在影响研究结论的严重错误或者学术不端行为，本刊将根据具体情况及时发布更正声明或者撤稿声明，并说明有关原因。
+            </p>
+
+        </section>
+
+
+        <!-- 五、版权与开放获取 -->
+
+        <section class="chapter">
+
+            <h2 class="chapter-title">
+                五、版权与开放获取
+            </h2>
+
+            <p class="article">
+                <span class="article-title">
+                    （一）版权转让。
+                </span>
+                稿件一经录用，作者须按照本刊规定签署《版权转让协议》，将有关稿件的出版权、网络传播权等约定权利授予《泰中学刊》编辑部。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （二）作者权益。
+                </span>
+                作者依法保留稿件署名权及约定范围内的学术使用权。作者需将已发表论文收录于个人学术成果集或者教学材料时，应按照本刊有关规定办理。
+            </p>
+
+            <p class="article">
+                <span class="article-title">
+                    （三）开放获取。
+                </span>
+                本刊积极推进开放获取（Open Access，OA）出版，促进学术成果的传播、利用与共享。有关开放获取方式和授权范围，以本刊具体出版政策及相关协议为准。
+            </p>
+
+        </section>
+
+
+        <!-- 六、投诉与申诉 -->
+
+        <section class="chapter">
+
+            <h2 class="chapter-title">
+                六、投诉与申诉
+            </h2>
+
+            <p class="article">
+                作者、审稿人或者其他相关方对编辑部作出的稿件处理决定、学术不端调查结果或者其他出版伦理事项有异议的，可向《泰中学刊》编辑部提出书面投诉或者申诉。编辑部将在收到完整材料后30个工作日内进行处理并予以回复。
+            </p>
+
+        </section>
+
+
+        <!-- 七、附则 -->
+
+        <section class="chapter final-clause">
+
+            <h2 class="chapter-title">
+                七、附则
+            </h2>
+
+            <p class="article">
+                本出版伦理声明自发布之日起施行，适用于《泰中学刊》的投稿、审稿、编辑及出版活动。
+            </p>
+
+            <p class="article">
+                本声明未尽事宜，由《泰中学刊》编辑部按照有关学术出版伦理规范和本刊相关制度处理。
+            </p>
+
+            <p class="article">
+                本声明的解释权归《泰中学刊》编辑部及泰中學會集團有限公司所有。
+            </p>
+
+            <div class="publisher-note">
+
+                <strong>
+                    出版法人：
+                </strong>
+
+                泰中學會集團有限公司
+
+                <span class="publisher-en">
+                    CHARTERED THAI-CHINESE SOCIETY GROUP CO., LIMITED
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- 落款 -->
+
+        <div class="signature">
+
+            <div class="office">
+                《泰中学刊》编辑部
+            </div>
+
+            <div>
+                2026年8月
+            </div>
+
+        </div>
+
+    </article>
+
+</section>
+
+</main>
+
+
+<footer>
+
+    出版单位：泰中學會集團有限公司CHARTERED THAI-CHINESE SOCIETY GROUP CO., LIMITED
+
+</footer>
+
+
+</body>
+
+</html>

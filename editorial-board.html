@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        学刊编委 | 泰中学刊 | Journal of Thai Chinese Studies
+    </title>
+
+    <meta
+        name="description"
+        content="《泰中学刊》编委会及编辑部成员信息。"
+    >
+
+    <style>
+
+        :root {
+            --paper: #F5EFE3;
+            --paper-light: #FBF7EF;
+            --red: #7A1F1F;
+            --red-light: #8B2E2E;
+            --deep-red: #4E1717;
+            --gold: #A67C32;
+            --bronze: #8C6A2F;
+            --text: #3A2E28;
+            --muted: #75675C;
+            --border: #D8C6A4;
+            --white: #FFFFFF;
+        }
+
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+            background: var(--paper);
+            color: var(--text);
+
+            font-family:
+                "Noto Serif SC",
+                "Source Han Serif SC",
+                "Songti SC",
+                "STSong",
+                "SimSun",
+                serif;
+
+            line-height: 1.85;
+        }
+
+
+        /* =====================================
+           顶部 Logo
+        ===================================== */
+
+        .journal-header {
+            background: var(--paper-light);
+            text-align: center;
+
+            padding:
+                28px
+                20px
+                20px;
+        }
+
+
+        .journal-logo {
+            width: 520px;
+            max-width: 92%;
+            height: auto;
+
+            display: block;
+            margin: 0 auto;
+        }
+
+
+        /* =====================================
+           导航栏
+        ===================================== */
+
+        .main-nav {
+            background: var(--red);
+
+            border-top:
+                3px solid var(--gold);
+
+            border-bottom:
+                3px solid var(--gold);
+        }
+
+
+        .main-nav ul {
+            max-width: 1250px;
+
+            margin: 0 auto;
+            padding: 0;
+
+            list-style: none;
+
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+        }
+
+
+        .main-nav li {
+            flex: 1;
+            text-align: center;
+        }
+
+
+        .main-nav a {
+            display: flex;
+            flex-direction: column;
+
+            align-items: center;
+            justify-content: center;
+
+            min-height: 72px;
+
+            padding:
+                10px
+                5px;
+
+            color: var(--white);
+
+            text-decoration: none;
+
+            font-size: 15px;
+
+            transition:
+                background
+                0.25s ease;
+        }
+
+
+        .main-nav a:hover {
+            background: var(--red-light);
+        }
+
+
+        .main-nav .en {
+            display: block;
+
+            margin-top: 2px;
+
+            font-family:
+                Georgia,
+                "Times New Roman",
+                serif;
+
+            font-size: 9px;
+
+            opacity: 0.82;
+        }
+
+
+        /* =====================================
+           页面标题
+        ===================================== */
+
+        .hero {
+            background: var(--paper-light);
+
+            padding:
+                65px
+                30px
+                50px;
+
+            border-bottom:
+                1px solid var(--border);
+        }
+
+
+        .hero-inner {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+
+        .section-kicker {
+            color: var(--bronze);
+
+            font-family:
+                Georgia,
+                "Times New Roman",
+                serif;
+
+            font-size: 15px;
+
+            letter-spacing: 1.8px;
+
+            margin-bottom: 6px;
+        }
+
+
+        .hero h1 {
+            color: var(--red);
+
+            font-size: 36px;
+
+            font-weight: 700;
+
+            margin-bottom: 4px;
+        }
+
+
+        .hero-en {
+            color: var(--bronze);
+
+            font-family:
+                Georgia,
+                "Times New Roman",
+                serif;
+
+            font-size: 21px;
+
+            margin-bottom: 26px;
+        }
+
+
+        .gold-divider {
+            width: 70px;
+            height: 3px;
+
+            background: var(--gold);
+
+            margin-bottom: 25px;
+        }
+
+
+        .hero p {
+            max-width: 900px;
+
+            font-size: 16px;
+
+            line-height: 2;
+
+            text-align: justify;
+
+            text-indent: 2em;
+        }
+
+
+        /* =====================================
+           编委会主体
+        ===================================== */
+
+        .board-section {
+            padding:
+                65px
+                30px
+                75px;
+        }
+
+
+        .board-inner {
+            max-width: 1100px;
+
+            margin: 0 auto;
+        }
+
+
+        .board-card {
+            background: var(--paper-light);
+
+            border:
+                1px solid var(--border);
+
+            border-top:
+                5px solid var(--red);
+
+            padding:
+                42px
+                44px
+                38px;
+
+            margin-bottom: 38px;
+
+            box-shadow:
+                0 8px 25px
+                rgba(70, 40, 20, 0.06);
+        }
+
+
+        .board-card h2 {
+            color: var(--red);
+
+            font-size: 28px;
+
+            margin-bottom: 4px;
+        }
+
+
+        .board-card .en-title {
+            color: var(--bronze);
+
+            font-family:
+                Georgia,
+                "Times New Roman",
+                serif;
+
+            font-size: 14px;
+
+            margin-bottom: 30px;
+        }
+
+
+        /* =====================================
+           职务行
+        ===================================== */
+
+        .role-row {
+            display: grid;
+
+            grid-template-columns:
+                170px
+                1fr;
+
+            gap: 28px;
+
+            padding:
+                20px
+                0;
+
+            border-bottom:
+                1px solid #DCCCAD;
+        }
+
+
+        .role-row:last-child {
+            border-bottom: none;
+        }
+
+
+        .role-title {
+            color: var(--red);
+
+            font-size: 17px;
+
+            font-weight: 700;
+        }
+
+
+        .role-title span {
+            display: block;
+
+            color: var(--bronze);
+
+            font-family:
+                Georgia,
+                "Times New Roman",
+                serif;
+
+            font-size: 11px;
+
+            font-weight: normal;
+
+            margin-top: 3px;
+        }
+
+
+        .role-names sup {
+            font-size: 0.65em;
+            line-height: 0;
+            vertical-align: super;
+        }
+
+
+        .role-names {
+            color: var(--text);
+
+            font-size: 17px;
+
+            line-height: 1.9;
+        }
+
+
+        /* =====================================
+           编委名单
+        ===================================== */
+
+        .members-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, minmax(0, 1fr));
+
+            gap:
+                12px
+                30px;
+
+            align-items: start;
+        }
+
+
+        .member {
+            padding:
+                7px
+                0;
+
+            color: var(--text);
+
+            line-height: 1.75;
+
+            overflow-wrap: anywhere;
+            word-break: normal;
+        }
+
+
+        /* =====================================
+           说明
+        ===================================== */
+
+        .note-section {
+            background: var(--paper-light);
+
+            padding:
+                48px
+                30px
+                58px;
+        }
+
+
+        .note-inner {
+            max-width: 1100px;
+
+            margin: 0 auto;
+
+            color: var(--muted);
+
+            font-size: 14px;
+
+            line-height: 1.9;
+        }
+
+
+        .note-inner strong {
+            color: var(--red);
+        }
+
+
+        .board-notes {
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.9;
+            overflow-wrap: anywhere;
+        }
+
+
+        .board-notes strong {
+            color: var(--red);
+        }
+
+
+        .board-notes span {
+            margin-right: 1em;
+        }
+
+
+        /* =====================================
+           页脚
+        ===================================== */
+
+        footer {
+            background: var(--deep-red);
+
+            color: #D9C59A;
+
+            text-align: center;
+
+            padding:
+                24px
+                15px;
+
+            border-top:
+                3px solid var(--gold);
+
+            font-family:
+                Georgia,
+                "Times New Roman",
+                serif;
+
+            font-size: 12px;
+        }
+
+
+        /* =====================================
+           平板
+        ===================================== */
+
+        @media (max-width: 950px) {
+
+            .main-nav ul {
+                flex-wrap: wrap;
+            }
+
+
+            .main-nav li {
+                flex:
+                    0 0
+                    25%;
+            }
+
+
+            .members-grid {
+                grid-template-columns:
+                    repeat(2, minmax(0, 1fr));
+            }
+
+        }
+
+
+        /* =====================================
+           手机
+        ===================================== */
+
+        @media (max-width: 650px) {
+
+            .journal-logo {
+                width: 95%;
+            }
+
+
+            .main-nav li {
+                flex:
+                    0 0
+                    50%;
+            }
+
+
+            .main-nav a {
+                min-height: 64px;
+                font-size: 14px;
+            }
+
+
+            .hero {
+                padding:
+                    45px
+                    22px;
+            }
+
+
+            .hero h1 {
+                font-size: 29px;
+            }
+
+
+            .board-section {
+                padding:
+                    45px
+                    18px;
+            }
+
+
+            .board-card {
+                padding:
+                    30px
+                    22px;
+            }
+
+
+            .role-row {
+                grid-template-columns: 1fr;
+
+                gap: 8px;
+            }
+
+
+            .members-grid {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================
+     Logo
+===================================== -->
+
+<header class="journal-header">
+
+    <img
+        src="logo.png"
+        alt="泰中学刊 Journal of Thai Chinese Studies"
+        class="journal-logo"
+    >
+
+</header>
+
+
+<!-- =====================================
+     导航栏
+===================================== -->
+
+<nav class="main-nav">
+
+    <ul>
+
+        <li>
+            <a href="index.html">
+                首页
+                <span class="en">
+                    Home
+                </span>
+            </a>
+        </li>
+
+
+        <li>
+            <a href="history.html">
+                过往历史
+                <span class="en">
+                    History
+                </span>
+            </a>
+        </li>
+
+
+        <li>
+            <a href="society.html">
+                泰中学会
+                <span class="en">
+                    Thai-Chinese Society
+                </span>
+            </a>
+        </li>
+
+
+        <li>
+            <a href="editorial-board.html">
+                学刊编委
+                <span class="en">
+                    Editorial Board
+                </span>
+            </a>
+        </li>
+
+
+        <li>
+            <a href="submission.html">
+                投稿指南
+                <span class="en">
+                    Submission Guidelines
+                </span>
+            </a>
+        </li>
+
+
+        <li>
+            <a href="ethics.html">
+                出版伦理
+                <span class="en">
+                    Publication Ethics
+                </span>
+            </a>
+        </li>
+
+
+        <li>
+            <a href="contact.html">
+                联系我们
+                <span class="en">
+                    Contact
+                </span>
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+<main>
+
+
+<!-- =====================================
+     页面标题
+===================================== -->
+
+<section class="hero">
+
+    <div class="hero-inner">
+
+        <div class="section-kicker">
+            EDITORIAL BOARD
+        </div>
+
+        <h1>
+            学刊编委
+        </h1>
+
+        <div class="hero-en">
+            Editorial Board
+        </div>
+
+        <div class="gold-divider"></div>
+
+        <p>
+            《泰中学刊》编委会及编辑部负责学刊的学术规划、稿件组织、同行评议、编辑出版及相关学术事务。
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     编委会及编辑部
+===================================== -->
+
+<section class="board-section">
+
+    <div class="board-inner">
+
+
+        <!-- =================================
+             《泰中学刊》编委会
+        ================================= -->
+
+        <div class="board-card">
+
+            <h2>
+                《泰中学刊》编委会
+            </h2>
+
+            <div class="en-title">
+                Editorial Board (Preparatory)
+            </div>
+
+
+            <!-- 名誉主编 -->
+
+            <div class="role-row">
+
+                <div class="role-title">
+
+                    名誉主编
+
+                    <span>
+                        Honorary Editors-in-Chief
+                    </span>
+
+                </div>
+
+
+                <div class="role-names">
+                    黎道纲　庄国土　张禹东
+                </div>
+
+            </div>
+
+
+            <!-- 学术顾问 -->
+
+            <div class="role-row">
+
+                <div class="role-title">
+
+                    学术顾问
+
+                    <span>
+                        Academic Advisors
+                    </span>
+
+                </div>
+
+
+                <div class="role-names">
+                    程爱民　刘玉照　杨　楹　叶　军
+                </div>
+
+            </div>
+
+
+            <!-- 主任 -->
+
+            <div class="role-row">
+
+                <div class="role-title">
+
+                    主任
+
+                    <span>
+                        Director
+                    </span>
+
+                </div>
+
+
+                <div class="role-names">
+                    王天松
+                </div>
+
+            </div>
+
+
+            <!-- 副主任 -->
+
+            <div class="role-row">
+
+                <div class="role-title">
+
+                    副主任
+
+                    <span>
+                        Deputy Directors
+                    </span>
+
+                </div>
+
+
+                <div class="role-names">
+                    罗建平　钟大荣　王　也<sup>1</sup>
+                </div>
+
+            </div>
+
+
+            <!-- 编委 -->
+
+            <div class="role-row">
+
+                <div class="role-title">
+
+                    编委
+
+                    <span>
+                        Editorial Board Members
+                    </span>
+
+                </div>
+
+
+                <div class="role-names">
+
+                    <div class="members-grid">
+
+
+                        <div class="member">
+                            陈景熙
+                        </div>
+
+
+                        <div class="member">
+                            方　芳
+                        </div>
+
+
+                        <div class="member">
+                            方奕鸿（马来西亚）<sup>2</sup>
+                        </div>
+
+
+                        <div class="member">
+                            何启才（马来西亚）<sup>3</sup>
+                        </div>
+
+
+                        <div class="member">
+                            洪德坤（泰国）<sup>4</sup>
+                        </div>
+
+
+                        <div class="member">
+                            胡建刚
+                        </div>
+
+
+                        <div class="member">
+                            胡燕华
+                        </div>
+
+
+                        <div class="member">
+                            柯群英（新加坡）<sup>5</sup>
+                        </div>
+
+
+                        <div class="member">
+                            李志强
+                        </div>
+
+
+                        <div class="member">
+                            林德顺（马来西亚）<sup>6</sup>
+                        </div>
+
+
+                        <div class="member">
+                            刘　玲
+                        </div>
+
+
+                        <div class="member">
+                            刘文正
+                        </div>
+
+                        
+                        <div class="member">
+                            莫家浩（马来西亚）<sup>7</sup>
+                        </div>
+
+                        
+                        <div class="member">
+                            潘宏立（日本）<sup>8</sup>
+                        </div>
+
+
+                        <div class="member">
+                            任晓霏
+                        </div>
+
+
+                        <div class="member">
+                            唐根基（印尼）<sup>9</sup>
+                        </div>
+
+
+                        <div class="member">
+                            田　野
+                        </div>
+
+
+                        <div class="member">
+                            安喜乐（斯里兰卡）<sup>10</sup>
+                        </div>
+
+
+                        <div class="member">
+                            许庆红
+                        </div>
+
+
+                        <div class="member">
+                            翁康健
+                        </div>
+
+
+                        <div class="member">
+                            杨少涵
+                        </div>
+
+
+                        <div class="member">
+                            尹士伟
+                        </div>
+
+
+                        <div class="member">
+                            叶德平
+                        </div>
+
+
+                        <div class="member">
+                            张寒冰
+                        </div>
+
+
+                        <div class="member">
+                            张晶盈
+                        </div>
+
+
+                        <div class="member">
+                            赵　峥
+                        </div>
+
+
+                        <div class="member">
+                            郑文标
+                        </div>
+
+
+                        <div class="member">
+                            周　雳
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- =================================
+             《泰中学刊》编辑部
+        ================================= -->
+
+        <div class="board-card">
+
+            <h2>
+                《泰中学刊》编辑部
+            </h2>
+
+            <div class="en-title">
+                Editorial Office (Preparatory)
+            </div>
+
+
+            <!-- 主编 -->
+
+            <div class="role-row">
+
+                <div class="role-title">
+
+                    主编
+
+                    <span>
+                        Editor-in-Chief
+                    </span>
+
+                </div>
+
+
+                <div class="role-names">
+                    罗建平
+                </div>
+
+            </div>
+
+
+            <!-- 副主编 -->
+
+            <div class="role-row">
+
+                <div class="role-title">
+
+                    副主编
+
+                    <span>
+                        Deputy Editors-in-Chief
+                    </span>
+
+                </div>
+
+
+                <div class="role-names">
+                    王天松　钟大荣　王　也<sup>1</sup>
+                </div>
+
+            </div>
+
+
+            <!-- 执行编辑 -->
+
+            <div class="role-row">
+
+                <div class="role-title">
+
+                    执行编辑
+
+                    <span>
+                        Executive Editor
+                    </span>
+
+                </div>
+
+
+                <div class="role-names">
+                    吴云龙<sup>11</sup>
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <p class="board-notes">
+            <strong>备注：</strong><span>1. 中国籍旅居泰国</span>
+            <span>2. 马来西亚籍，英文姓名：Mr. H'ng Gaik Hong, PhD</span>
+            <span>3. 马来西亚籍，英文姓名：Mr. Ho Kee Chye, PhD</span>
+            <span>4. 泰国籍，英文姓名：Mr. Warakorn Angsumalee, PhD</span>
+            <span>5. 新加坡籍，英文姓名：Prof. Kuah Khun Eng, PhD</span>
+            <span>6. 马来西亚籍，英文姓名：Mr. Tek-Soon Ling, PhD</span>
+            <span>7. 马来西亚籍，英文姓名：Mr. Bak Jia How, PhD</span>
+            <span>8. 中国籍旅居日本</span>
+            <span>9. 印度尼西亚籍籍，英文姓名：Mr. Herman, PhD</span>
+            <span>10. 斯里兰卡籍，英文姓名：Mr. Thelikadakankanamge Asela Prabath Kumara, PhD</span>
+            <span>11. 中国籍旅居泰国</span>
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- =====================================
+     Footer
+===================================== -->
+
+<footer>
+
+    出版单位：泰中學會集團有限公司CHARTERED THAI-CHINESE SOCIETY GROUP CO., LIMITED
+
+</footer>
+
+
+</body>
+
+</html>
